@@ -1,0 +1,8 @@
+[submodule "repos/ms-swift"]
+	path = repos/ms-swift
+	url = git@github.com:Suhao07/UrbanNav.git
+	branch = feat/sidewalk-navigation
+[submodule "repos/InternNav"]
+	path = repos/InternNav
+	url = git@github.com:Suhao07/MemNav.git
+	branch = feat/SAM-supervisor-and-QA-module
